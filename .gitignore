@@ -1,0 +1,5 @@
+**/*
+!/.gitignore
+!/README.md
+!/check_reply.py
+!/test_check_reply.py
